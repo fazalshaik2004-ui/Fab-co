@@ -9,6 +9,9 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    z-index: 1;
 }
 
 .logo {
@@ -36,7 +39,7 @@ a {
     flex-direction: column;
     align-items: center;
     height: 80vh;
-    padding: 30px;
+    padding: 50px;
 }
 
 .banner h1 {
