@@ -34,9 +34,9 @@ a {
     background-size: cover;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
     height: 80vh;
+    padding: 30px;
 }
 
 .banner h1 {
